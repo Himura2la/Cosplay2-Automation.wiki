@@ -1,7 +1,7 @@
 1. [Установить последнюю версию Python](https://www.python.org/downloads/)
 1. [Скачать архив с кодом](https://github.com/Himura2la/Cosplay2-Automation/archive/refs/heads/master.zip) и распаковать его куда-нибудь
 2. Открыть папку с распакованным архивом. Для удобства работы, рекомендуется открыть эту папку в [Visual Studio Code](https://code.visualstudio.com/)
-3. Создать рядом с файлом `config.example.yml` файл `config.yml` (можно скопировать первый и переименовать)
+3. Скопировать файл `config.example.yml` и переименовать его в `config.yml`
 4. Открыть файл `config.yml` (если Вы не используете Visual Studio Code, можно открыть его Блокнотом). Стереть из файла всё что идёт до секции `### VK ###`
 5. Получить токен приложения: пройти по ссылке [https://oauth.vk.com/authorize?v=5.126&response_type=token&display=page&redirect_uri=https://oauth.vk.com/blank.html&scope=friends,groups&client_id=7728992](https://oauth.vk.com/authorize?v=5.126&response_type=token&display=page&redirect_uri=https://oauth.vk.com/blank.html&scope=friends,groups&client_id=7728992) и скопировать из адресной строки длинный набор букв и цифр между `access_token=` и `&expires_in`. Этот токен даёт доступ к Вашей страничке ВК, надо его хранить в секрете и обращаться с ним как с паролем от ВК. Если Вас пугает предупреждение на странице, попросите знакомого программиста глянуть файл [vk_inviter.py](/Himura2la/Cosplay2-Automation/blob/master/etc/vk_inviter.py) (который мы будем запускать) и подтвердить что он не делает ничего опасного.
 6. Вставить скопированный токен между апострофами в строку `vk_token: 'сюда'`
