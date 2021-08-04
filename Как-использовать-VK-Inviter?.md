@@ -4,6 +4,8 @@
 3. Скопировать файл `config.example.yml` и переименовать его в `config.yml`
 4. Открыть файл `config.yml` (если Вы не используете Visual Studio Code, можно открыть его Блокнотом). Стереть из файла всё что идёт до секции `### VK ###`
 5. Получить токен приложения: пройти по ссылке [https://oauth.vk.com/authorize?v=5.126&response_type=token&display=page&redirect_uri=https://oauth.vk.com/blank.html&scope=friends,groups&client_id=7728992](https://oauth.vk.com/authorize?v=5.126&response_type=token&display=page&redirect_uri=https://oauth.vk.com/blank.html&scope=friends,groups&client_id=7728992) и скопировать из адресной строки длинный набор букв и цифр между `access_token=` и `&expires_in`. Этот токен даёт доступ к Вашей страничке ВК, надо его хранить в секрете и обращаться с ним как с паролем от ВК. Если Вас пугает предупреждение на странице, попросите знакомого программиста глянуть файл [vk_inviter.py](/Himura2la/Cosplay2-Automation/blob/master/etc/vk_inviter.py) (который мы будем запускать) и подтвердить что он не делает ничего опасного.
+   > Каждый раз при переходе по ссылке, генерируется новый токен, который действует всего сутки.
+   > Рекомендуется создавать новый токен каждый раз перед началом работы со скриптом.
 6. Вставить скопированный токен между апострофами в строку `vk_token: 'сюда'`
 7. Вставить в `inviter_source_group` id группы, которая является организатором мероприятия вместо группы YnO
 7. Вставить в `inviter_target_group` id мероприятия, в которое надо приглашать участников группы (вместо YnO)
